@@ -1,23 +1,30 @@
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Projects from "@/components/Projects";
-import Experience from "@/components/Experience";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
-import { FloatingNav } from "@/components/ui/FloatingNavbar";
-import { navItems } from "@/constants";
+import Preloader from "@/components/v2/Preloader";
+import Cursor from "@/components/v2/Cursor";
+import Background from "@/components/v2/Background";
+import Nav from "@/components/v2/Nav";
+import Hero from "@/components/v2/Hero";
+import About from "@/components/v2/About";
+import Marquee from "@/components/v2/Marquee";
+import Work from "@/components/v2/Work";
+import ExperienceSection from "@/components/v2/ExperienceSection";
+import Services from "@/components/v2/Services";
+import ContactSection from "@/components/v2/ContactSection";
 
 export default function Home() {
   return (
-    <main className="bg-black-100 overflow-hidden relative flex flex-col items-center w-full min-h-screen sm:px-10 px-5">
-      <div className="w-full max-w-7xl">
-        <FloatingNav navItems={navItems} />
+    <main className="v2-body v2-grain relative min-h-screen overflow-x-clip">
+      <Preloader />
+      <Cursor />
+      <Background />
+      <Nav />
+      <div className="relative z-10">
         <Hero />
         <About />
-        <Projects />
-        <Experience />
-        <Contact />
-        <Footer />
+        <Marquee />
+        <Work />
+        <ExperienceSection />
+        <Services />
+        <ContactSection />
       </div>
     </main>
   );

@@ -15,8 +15,9 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Fauzan's Portfolio",
-  description: "A 3D portfolio website built with Next.js and Three.js",
+  title: "Fauzan Ramadhan — Fullstack Developer",
+  description:
+    "Fullstack developer in Jakarta building complete web products — React, Next.js, Firebase, GSAP and Three.js. Available for freelance projects.",
 };
 
 export default function RootLayout({
