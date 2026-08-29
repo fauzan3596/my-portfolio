@@ -65,6 +65,75 @@ export const technologies = [
 
 export const myProjects = [
   {
+    title: "Alonica Hills - Luxury Property Showcase",
+    desc: "Alonica Hills is a luxury residential property website for an exclusive housing development in Cilandak, South Jakarta. It presents the project through floor-by-floor room galleries, an interactive master site plan, and a strategic-location map with nearby malls, transport and real travel times — giving prospective buyers everything they need to explore the property before booking a private visit.",
+    subdesc:
+        "Built end to end with Next.js, TypeScript and Tailwind CSS, the site delivers a fast, image-rich and fully responsive experience with smooth scroll reveals, a downloadable brochure form and direct WhatsApp booking. Designed, developed and shipped solo — from first sketch to production.",
+    href: "https://alonica-hills.com/",
+    texture: "/textures/project/project6.mp4",
+    logo: "/assets/projects/alonica-logo.png",
+    logoStyle: {
+      backgroundColor: "#0E1A14",
+      border: "0.2px solid #1B3327",
+      boxShadow: "0px 0px 60px 0px #2FB57A4D",
+    },
+    spotlight: "/assets/projects/spotlight1.png",
+    tags: [
+      {
+        id: 1,
+        name: "Next.js",
+        path: "/assets/tech/nextjs.png",
+      },
+      {
+        id: 2,
+        name: "TypeScript",
+        path: "/assets/tech/typescript.png",
+      },
+      {
+        id: 3,
+        name: "TailwindCSS",
+        path: "/assets/tech/tailwind.png",
+      },
+      {
+        id: 4,
+        name: "React.js",
+        path: "/assets/tech/reactjs.png",
+      },
+    ],
+  },
+  {
+    title: "Wedding Invitation - Interactive Digital Invite",
+    desc: "An interactive digital wedding invitation built around a cozy, hand-illustrated living-room scene. Instead of a plain scrolling page, guests explore the room and tap illustrated objects to open each section — the bride & groom profile, the couple's love story, a photo gallery, an interactive venue map, RSVP and gift (hadiah) details, and a guest message wall — all guided by a friendly onboarding tutorial and two animated cat mascots, Haku & Kuma.",
+    subdesc:
+        "A mobile-first single-page app built with React, TypeScript and Tailwind CSS, with smooth entrance animations, a save-the-date cover, background music toggle and fully responsive illustrated layout. Designed, developed and shipped solo — from concept to production on Vercel.",
+    href: "https://wedding-inv-psi.vercel.app/",
+    texture: "/textures/project/project7.mp4",
+    logo: "/assets/projects/wedding-logo.png",
+    logoStyle: {
+      backgroundColor: "#2A1520",
+      border: "0.2px solid #3E2130",
+      boxShadow: "0px 0px 60px 0px #C56A7A4D",
+    },
+    spotlight: "/assets/projects/spotlight2.png",
+    tags: [
+      {
+        id: 1,
+        name: "React.js",
+        path: "/assets/tech/reactjs.png",
+      },
+      {
+        id: 2,
+        name: "TypeScript",
+        path: "/assets/tech/typescript.png",
+      },
+      {
+        id: 3,
+        name: "TailwindCSS",
+        path: "/assets/tech/tailwind.png",
+      },
+    ],
+  },
+  {
     title: "RoomCraft - 3D Room Designer",
     desc: "RoomCraft is an innovative platform that simplifies room planning and interior design in a 3D environment. With interactive features like furniture selection, position adjustments, and real-time design visualization, users can effortlessly create their dream spaces without needing professional design skills.",
     subdesc:
@@ -246,75 +315,6 @@ export const myProjects = [
       },
     ],
   },
-  {
-    title: "Alonica Hills - Luxury Property Showcase",
-    desc: "Alonica Hills is a luxury residential property website for an exclusive housing development in Cilandak, South Jakarta. It presents the project through floor-by-floor room galleries, an interactive master site plan, and a strategic-location map with nearby malls, transport and real travel times — giving prospective buyers everything they need to explore the property before booking a private visit.",
-    subdesc:
-      "Built end to end with Next.js, TypeScript and Tailwind CSS, the site delivers a fast, image-rich and fully responsive experience with smooth scroll reveals, a downloadable brochure form and direct WhatsApp booking. Designed, developed and shipped solo — from first sketch to production.",
-    href: "https://alonica-hills.com/",
-    texture: "/textures/project/project6.mp4",
-    logo: "/assets/projects/alonica-logo.png",
-    logoStyle: {
-      backgroundColor: "#0E1A14",
-      border: "0.2px solid #1B3327",
-      boxShadow: "0px 0px 60px 0px #2FB57A4D",
-    },
-    spotlight: "/assets/projects/spotlight1.png",
-    tags: [
-      {
-        id: 1,
-        name: "Next.js",
-        path: "/assets/tech/nextjs.png",
-      },
-      {
-        id: 2,
-        name: "TypeScript",
-        path: "/assets/tech/typescript.png",
-      },
-      {
-        id: 3,
-        name: "TailwindCSS",
-        path: "/assets/tech/tailwind.png",
-      },
-      {
-        id: 4,
-        name: "React.js",
-        path: "/assets/tech/reactjs.png",
-      },
-    ],
-  },
-  {
-    title: "Wedding Invitation - Interactive Digital Invite",
-    desc: "An interactive digital wedding invitation built around a cozy, hand-illustrated living-room scene. Instead of a plain scrolling page, guests explore the room and tap illustrated objects to open each section — the bride & groom profile, the couple's love story, a photo gallery, an interactive venue map, RSVP and gift (hadiah) details, and a guest message wall — all guided by a friendly onboarding tutorial and two animated cat mascots, Haku & Kuma.",
-    subdesc:
-      "A mobile-first single-page app built with React, TypeScript and Tailwind CSS, with smooth entrance animations, a save-the-date cover, background music toggle and fully responsive illustrated layout. Designed, developed and shipped solo — from concept to production on Vercel.",
-    href: "https://wedding-inv-psi.vercel.app/",
-    texture: "/textures/project/project7.mp4",
-    logo: "/assets/projects/wedding-logo.png",
-    logoStyle: {
-      backgroundColor: "#2A1520",
-      border: "0.2px solid #3E2130",
-      boxShadow: "0px 0px 60px 0px #C56A7A4D",
-    },
-    spotlight: "/assets/projects/spotlight2.png",
-    tags: [
-      {
-        id: 1,
-        name: "React.js",
-        path: "/assets/tech/reactjs.png",
-      },
-      {
-        id: 2,
-        name: "TypeScript",
-        path: "/assets/tech/typescript.png",
-      },
-      {
-        id: 3,
-        name: "TailwindCSS",
-        path: "/assets/tech/tailwind.png",
-      },
-    ],
-  },
 ];
 
 export const myExperiences = [
@@ -331,7 +331,7 @@ export const myExperiences = [
   {
     id: 2,
     name: "PT Integra Solusi Mandiri",
-    pos: "Software Developer Internship",
+    pos: "Software Developer",
     duration: "Jan 2022 - Jul 2022",
     title:
       "Developed an internal mobile app to improve internal operations. Worked on app architecture, feature implementation, and testing, gaining hands-on experience in mobile app development.",

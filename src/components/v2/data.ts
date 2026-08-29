@@ -110,7 +110,7 @@ export const experiences = [
   },
   {
     id: 3,
-    name: "PT Integra Solusi Mandiri",
+    name: "PT Integra Solusi",
     pos: "Software Developer Intern",
     duration: "Jan 2022 — Jul 2022",
     desc: "Developed an internal mobile app to improve company operations — architecture, feature implementation and testing, hands-on from start to finish.",
